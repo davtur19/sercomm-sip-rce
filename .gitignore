@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+last_payload.bin
+vgw_app_rce_log.jsonl
+rev_shell
